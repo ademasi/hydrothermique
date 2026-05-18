@@ -1,6 +1,6 @@
 {
   "name": "Hydrothermique",
   "render_readme": true,
-  "homeassistant": "2024.10.0",
+  "homeassistant": "2026.5.0",
   "country": ["FR", "CH", "BE", "CA"]
 }

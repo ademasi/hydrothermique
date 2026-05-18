@@ -5,14 +5,14 @@ description = "Home Assistant custom integration that classifies indoor hygrothe
 readme = "README.md"
 authors = [{ name = "Alexandre De Masi", email = "alexandre.demasi@gmail.com" }]
 license = { text = "MIT" }
-requires-python = ">=3.12,<3.14"
+requires-python = ">=3.14.2"
 dependencies = []
 
 [dependency-groups]
 dev = [
-    "pytest>=8.3",
-    "pytest-asyncio>=0.24",
-    "pytest-homeassistant-custom-component>=0.13.190",
+    "pytest>=9.0",
+    "pytest-asyncio>=1.0",
+    "pytest-homeassistant-custom-component>=0.13.330",
     "ruff>=0.7",
 ]
 
@@ -24,7 +24,7 @@ addopts = "-q"
 
 [tool.ruff]
 line-length = 100
-target-version = "py312"
+target-version = "py314"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP", "SIM"]

@@ -8,6 +8,7 @@
   "config_flow": true,
   "integration_type": "service",
   "iot_class": "calculated",
+  "min_ha_version": "2026.5.0",
   "requirements": [],
   "dependencies": []
 }
