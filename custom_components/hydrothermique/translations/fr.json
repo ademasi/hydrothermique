@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Ajouter une pièce",
+        "description": "Choisissez les capteurs de température et d'humidité pour une pièce. Relancez ce flux pour ajouter d'autres pièces.",
+        "data": {
+          "room_name": "Nom de la pièce",
+          "temperature_entity": "Capteur de température",
+          "humidity_entity": "Capteur d'humidité"
+        }
+      }
+    },
+    "error": {
+      "room_name_required": "Veuillez fournir un nom de pièce.",
+      "same_entity": "Les capteurs de température et d'humidité doivent être différents."
+    },
+    "abort": {
+      "already_configured": "Cette combinaison de capteurs est déjà configurée."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "zone": {
+        "state": {
+          "comfort": "Confort",
+          "dry": "Sécheresse",
+          "mold_risk": "Risque de moisissures",
+          "dust_mite_risk": "Risque d'acariens",
+          "cold": "Froid",
+          "hot": "Chaud",
+          "borderline": "Limite",
+          "unknown": "Inconnu"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add a room",
+        "description": "Pick the temperature and humidity sensors for one room. Re-run this to add additional rooms.",
+        "data": {
+          "room_name": "Room name",
+          "temperature_entity": "Temperature sensor",
+          "humidity_entity": "Humidity sensor"
+        }
+      }
+    },
+    "error": {
+      "room_name_required": "Please provide a room name.",
+      "same_entity": "Temperature and humidity sensors must be different entities."
+    },
+    "abort": {
+      "already_configured": "This combination of sensors is already configured."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "zone": {
+        "state": {
+          "comfort": "Comfort",
+          "dry": "Dry",
+          "mold_risk": "Mold risk",
+          "dust_mite_risk": "Dust mite risk",
+          "cold": "Cold",
+          "hot": "Hot",
+          "borderline": "Borderline",
+          "unknown": "Unknown"
+        }
+      }
+    }
+  }
+}
